@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: nexus
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      # Optional: durable Postgres (Neon/Supabase free tier). Without it, SQLite
+      # on the free tier is ephemeral — fine for demo, not for production data.
+      # - key: DATABASE_URL
+      #   sync: false
+      # Optional provider keys (server-side only):
+      # - key: OPENAI_API_KEY
+      #   sync: false
+      # - key: ANTHROPIC_API_KEY
+      #   sync: false
