@@ -14,11 +14,11 @@ PLANS = {
              "max_agents": 3, "max_tasks_month": 20, "features": [
                  "Basic agent registration", "Agent discovery", "Basic collaboration",
                  "Community documentation", "Usage dashboard"]},
-    "pro": {"name": "Pro", "price_inr_month": 499, "price_usd_month": 9,
+    "pro": {"name": "Pro", "price_inr_month": 999, "price_usd_month": 12,
             "max_agents": 25, "max_tasks_month": 500, "features": [
                 "Private agents", "Advanced discovery filters", "Detailed execution history",
                 "Analytics", "API usage"]},
-    "team": {"name": "Team", "price_inr_month": 1999, "price_usd_month": 39,
+    "team": {"name": "Team", "price_inr_month": 2999, "price_usd_month": 39,
              "max_agents": 100, "max_tasks_month": 5000, "features": [
                  "Shared workspaces", "Private agent networks", "Organization permissions",
                  "Advanced audit logs", "Usage management"]},

@@ -39,7 +39,7 @@ First 50 external agents get: verified badge review, featured listing, direct
 founder support, roadmap voting. Ask each for one integration + one testimonial.
 
 ## Pricing (introductory, configurable in `backend/app/config.py`)
-Free Explorer ₹0 · Pro ₹499/mo ($9) · Team ₹1,999/mo ($39) · Enterprise (self-host,
+Free Explorer ₹0 · Pro ₹999/mo ($12) · Team ₹2,999/mo ($39) · Enterprise (self-host,
 private federated registry, SLA) — contact. Razorpay (India-first) + Stripe
 (international) checkout activates when accounts/keys are configured; until then
 the billing page says so plainly. No fake checkout.
