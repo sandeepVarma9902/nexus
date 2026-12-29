@@ -1,6 +1,11 @@
 import os, warnings
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./nexus.db")
+# Neon/Heroku-style URLs need the psycopg v3 dialect for SQLAlchemy.
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = "postgresql+psycopg://" + DATABASE_URL[len("postgres://"):]
+elif DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = "postgresql+psycopg://" + DATABASE_URL[len("postgresql://"):]
 JWT_SECRET = os.getenv("JWT_SECRET", "")
 if not JWT_SECRET:
     JWT_SECRET = "dev-only-insecure-secret-change-me"
